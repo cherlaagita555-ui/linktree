@@ -1,0 +1,62 @@
+import React from 'react';
+
+export default function CinnamorollLinktree() {
+  const links = [
+    {
+      title: "Sanrio",
+      url: "https://pin.it/5TFq5stfn"
+    },
+    {
+      title: "Cinnamoroll",
+      url: "https://pin.it/5TFq5stfn"
+    }
+  ];
+
+  return (
+    <div className="min-h-screen flex items-center justify-center p-6" style={{
+      background: 'linear-gradient(135deg, #E8F4FF 0%, #B8D8F0 100%)'
+    }}>
+      <div className="w-full max-w-md">
+        {/* Profile Section */}
+        <div className="text-center mb-8">
+          <div className="w-24 h-24 mx-auto mb-4 rounded-full bg-white shadow-lg flex items-center justify-center">
+            <span className="text-5xl">☁️</span>
+          </div>
+          <h1 className="text-3xl font-bold mb-2" style={{ color: '#6BA4D8' }}>
+            Cinnamoroll
+          </h1>
+          <p className="text-sm" style={{ color: '#8AB8DB' }}>
+            ✨ Fluffy puppy from the clouds ✨
+          </p>
+        </div>
+
+        {/* Links */}
+        <div className="space-y-4">
+          {links.map((link, index) => (
+            <a
+              key={index}
+              href={link.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block w-full py-4 px-6 rounded-full text-center font-semibold text-lg transition-all duration-300 transform hover:scale-105 hover:shadow-xl"
+              style={{
+                backgroundColor: 'white',
+                color: '#6BA4D8',
+                border: '3px solid #B8D8F0'
+              }}
+            >
+              {link.title}
+            </a>
+          ))}
+        </div>
+
+        {/* Footer */}
+        <div className="text-center mt-8">
+          <p className="text-sm" style={{ color: '#8AB8DB' }}>
+            💙 Made with love 💙
+          </p>
+        </div>
+      </div>
+    </div>
+  );
+}
